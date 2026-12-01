@@ -1,0 +1,24 @@
+# STM32CubeIDE / Build artifacts
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.launch
+.settings/
+.metadata/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
